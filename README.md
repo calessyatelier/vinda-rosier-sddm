@@ -39,7 +39,7 @@ The wallpaper can be changed through the Background property in theme.conf.
 
 Visually tested on Kubuntu 26.04 using the Qt 6 SDDM greeter.
 
-Full authentication testing is pending.
+Real login authentication successfully tested on Kubuntu 26.04 LTS using SDDM and Qt 6.
 
 ## Version
 

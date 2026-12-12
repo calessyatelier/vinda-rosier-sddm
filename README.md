@@ -57,8 +57,11 @@ The public version includes an original emerald and gold background instead of c
 
 ## License
 
-Pending confirmation.
+Released under the MIT License.
 
+Copyright (c) 2026 Calessy Atelier.
+
+See the [LICENSE](LICENSE) file for details.
 ---
 
 **Calessy Atelier — 2026**
